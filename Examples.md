@@ -1,5 +1,3 @@
-# Examples
-
 In order to test our proposed tool, we need a valid model and constraints. 
 The first example is from Warmer & Kleppe book: Royal & Loyal.
 
