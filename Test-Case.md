@@ -23,8 +23,11 @@ Build project and launch Astah:
 # Using Astah:
 
 Open Warmer & Kleppe Royal and Loyal example Astah file:
+
     Go to Astah Menu
+
     Select 'File', then select 'Open ...'
+
     Select and open '/Users/marco/dvlp-2016-2/ocularium/specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta' file.
 
 
