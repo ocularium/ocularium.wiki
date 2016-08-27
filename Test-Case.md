@@ -17,6 +17,7 @@ Build project and launch Astah:
     % ../../astah-plugin-SDK-1.2/bin/astah-build
     % ../../astah-plugin-SDK-1.2/bin/astah-launch
 > Maven should echo: 'BUILD SUCCESS' after build command.
+
 > Astah application window should open up after launch command.
 
 # Using Astah:
