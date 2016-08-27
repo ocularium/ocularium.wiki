@@ -4,15 +4,20 @@ Set up ASDK:
 
     % set ASDK_HOME=/Users/marco/dvlp-2016-2/astah-plugin-SDK-1.2
     % set PATH=${ASDK_HOME}/bin
+> Terminal should echo commands back.
 
 Go to project folder:
 
     % cd /Users/marco/dvlp-2016-2/ocularium/simpleocl
+    % pwd
+> Terminal should echo project folder back.
 
 Build project and launch Astah:
 
     % ../../astah-plugin-SDK-1.2/bin/astah-build
     % ../../astah-plugin-SDK-1.2/bin/astah-launch
+> Maven should echo: 'BUILD SUCCESS' after build command.
+> Astah application window should open up after launch command.
 
 # Using Astah:
 
