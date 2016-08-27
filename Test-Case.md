@@ -32,13 +32,21 @@ Open Warmer & Kleppe Royal and Loyal example Astah file:
 
 
 Check plugin installation info:
+
     Go to Astah Menu
+
     Select Help | Plug in List
 
+> Plugin on list, plugin enabled, plugin name is, plugin description is.
+
 Export constraint file:
+
     Tool | Ocularium | Export OCL...
+> Message dialog should
 
 # Using Terminal:
 
 Check example OCL file content:
     % more ../specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl
+
+> Contents should
