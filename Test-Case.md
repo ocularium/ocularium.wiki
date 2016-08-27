@@ -1,4 +1,4 @@
-Using Terminal:
+# Using Terminal:
 
 Set up ASDK:
 
@@ -14,6 +14,8 @@ Build project and launch Astah:
     % ../../astah-plugin-SDK-1.2/bin/astah-build
     % ../../astah-plugin-SDK-1.2/bin/astah-launch
 
+# Using Astah:
+
 Open Warmer & Kleppe Royal and Loyal example Astah file:
     Go to Astah Menu
     Select 'File', then select 'Open ...'
@@ -21,8 +23,13 @@ Open Warmer & Kleppe Royal and Loyal example Astah file:
 
 
 Check plugin installation info:
-    %
+    Go to Astah Menu
+    Select Help | Plug in List
+
+Export constraint file:
+    Tool | Ocularium | Export OCL...
+
+# Using Terminal:
 
 Check example OCL file content:
-    %
-
+    % more ../specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl
