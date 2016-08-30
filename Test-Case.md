@@ -2,9 +2,10 @@
 
 Set up ASDK:
 
-    % set ASDK_HOME=/Users/marco/dvlp-2016-2/astah-plugin-SDK-1.2
-    % set PATH=${ASDK_HOME}/bin
+    % export ASDK_HOME=/Users/marco/dvlp-2016-2/astah-plugin-SDK-1.2
+    % export PATH=${PATH}:${ASDK_HOME}/bin
 > Terminal should echo commands back.
+** Note, on OS X, use the export command. Other systems may use the set command.
 
 Go to project folder:
 
