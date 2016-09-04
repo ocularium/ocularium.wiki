@@ -5,7 +5,8 @@ Set up ASDK:
     % export ASDK_HOME=/Users/marco/dvlp-2016-2/astah-plugin-SDK-1.2
     % export PATH=${PATH}:${ASDK_HOME}/bin
 > Terminal should echo commands back.
-** Note, on OS X, use the export command. Other systems may use the set command.
+
+>** Note, on OS X, use the export command. Other systems may use the set command.
 
 Go to project folder:
 
@@ -15,8 +16,8 @@ Go to project folder:
 
 Build project and launch Astah:
 
-    % ../../astah-plugin-SDK-1.2/bin/astah-build
-    % ../../astah-plugin-SDK-1.2/bin/astah-launch
+    % astah-build
+    % astah-launch
 > Maven should echo: 'BUILD SUCCESS' after build command.
 
 > Astah application window should open up after launch command.
