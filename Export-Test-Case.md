@@ -24,7 +24,7 @@ Launch Astah:
 
     % astah-launch
 
-> Maven should echo: 'BUILD SUCCESS' after build command.
+> Maven should echo: 'BUILD SUCCESS' after launch command.
 
 > Astah application window should open up after launch command.
 
