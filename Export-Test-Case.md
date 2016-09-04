@@ -58,6 +58,10 @@ Export constraint file:
 
 > Save file chooser dialog should appear.
 
+'/Users/marco/dvlp-2016-2/ocularium/specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl' file.
+
+> If the file already exists, select replace it.
+
 # Using Terminal:
 
 Check example OCL file content:
