@@ -19,3 +19,9 @@ Object Management Group provide XMI files with primitive types and other Unified
 The files are model revision dependent, we adopted the revision 2.5 (current as August 2016).
 
 We installed an Astah plugin in order to import a XMI model. Astah has a built-in XML import and export capability with a tool specific schema.
+
+## Requirements
+
+![Ocularium Astah Plug-in Requirements](https://raw.githubusercontent.com/wiki/ocularium/ocularium/images/mangan-royal-loyal-requirements.png)
+[Larger image](https://raw.githubusercontent.com/wiki/ocularium/ocularium/images/mangan-royal-loyal-requirements.png)
+
