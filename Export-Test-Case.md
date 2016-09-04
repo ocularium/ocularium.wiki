@@ -68,4 +68,4 @@ Check example OCL file content:
 
     % diff ../specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl ../specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl.expected
 
-> Contents should be the same.
+> Terminal will show no message and return prompt, indicating contents are the same.
