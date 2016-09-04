@@ -54,8 +54,9 @@ Check plugin installation info:
 
 Export constraint file:
 
-    Tool | Ocularium | Export OCL...
-> Message dialog should
+    Tools | Ocularium | Export OCL...
+
+> Save file chooser dialog should appear.
 
 # Using Terminal:
 
