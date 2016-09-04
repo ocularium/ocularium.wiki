@@ -22,7 +22,7 @@ Build project:
 
 Launch Astah:
 
- % astah-launch
+    % astah-launch
 
 > Maven should echo: 'BUILD SUCCESS' after build command.
 
