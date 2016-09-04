@@ -43,9 +43,14 @@ Check plugin installation info:
 
     Go to Astah Menu
 
-    Select Help | Plug in List
+    Select Help | Plugin List...
 
-> Plugin on list, plugin enabled, plugin name is, plugin description is.
+> Plugins dialog should open, ocularium simpleocl plugin for Astah* should be listed.
+
+> Ocularium simpleocl plugin state should be green.
+
+> Ocularium simpleocl plugin should be enabled (green).
+
 
 Export constraint file:
 
