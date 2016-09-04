@@ -22,7 +22,7 @@ We installed an Astah plugin in order to import a XMI model. Astah has a built-i
 
 ### Requirements
 
-![Ocularium Astah Plug-in Requirements](https://raw.githubusercontent.com/wiki/ocularium/ocularium/images/mangan-royal-loyal-requirements.png)
+![Royal and Loyal Requirements](https://raw.githubusercontent.com/wiki/ocularium/ocularium/images/mangan-royal-loyal-requirements.png)
 [Larger image](https://raw.githubusercontent.com/wiki/ocularium/ocularium/images/mangan-royal-loyal-requirements.png)
 
 
