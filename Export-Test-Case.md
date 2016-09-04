@@ -14,10 +14,16 @@ Go to project folder:
     % pwd
 > Terminal should echo project folder back.
 
-Build project and launch Astah:
+Build project:
 
     % astah-build
-    % astah-launch
+   
+> Maven should echo: 'BUILD SUCCESS' after build command.
+
+Launch Astah:
+
+ % astah-launch
+
 > Maven should echo: 'BUILD SUCCESS' after build command.
 
 > Astah application window should open up after launch command.
