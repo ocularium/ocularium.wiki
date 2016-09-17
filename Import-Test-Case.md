@@ -41,29 +41,28 @@ Open Warmer & Kleppe Royal and Loyal empty example Astah file:
 
     Select and open '/Users/marco/dvlp-2016-2/ocularium/specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2-empty.asta' file.
 
+Skip reference model update:
+
+    Select Cancel on Select Option dialog
 
 Check plugin installation info:
 
     Go to Astah Menu
 
-    Select Help | Plug in List
+    Select Help | Plugin List...
 
-> Plugin on list, plugin enabled, plugin name is, plugin description is.
+> Plugins dialog should open, ocularium simpleocl plugin for Astah* should be listed.
+
+> Ocularium simpleocl plugin state should be green.
+
+> Ocularium simpleocl plugin should be enabled (green).
 
 Import constraint file:
 
     Tool | Ocularium | Import OCL...
-> Message dialog should
 
-Export constraint file:
+> Open file chooser dialog should appear.
 
-    Tool | Ocularium | Export OCL...
-> Message dialog should
+'/Users/marco/dvlp-2016-2/ocularium/specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl.expected' file.
 
-# Using Terminal:
 
-Check example OCL file content:
-
-    % diff ../specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl.check ../specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl.expected
-
-> Contents should be the same.
