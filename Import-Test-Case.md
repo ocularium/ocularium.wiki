@@ -67,12 +67,21 @@ Select '/Users/marco/dvlp-2016-2/ocularium/specs/royalloyal/mangan-warmer-kleppe
 
 No error dialog must be presented.
 
+
 Export constraint file:
 
-    Tool | Ocularium | Export OCL...
+    Tools | Ocularium | Export OCL...
 
 > Save file chooser dialog should appear.
 
-Select '/Users/marco/dvlp-2016-2/ocularium/specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl.expected' file.
+Select '/Users/marco/dvlp-2016-2/ocularium/specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl' file.
 
+> If the file already exists, select replace it.
 
+# Using Terminal:
+
+Check example OCL file content:
+
+    % diff ../specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl ../specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl.expected
+
+> Terminal will show no message and return prompt, indicating contents are the same.
