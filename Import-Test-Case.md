@@ -63,6 +63,16 @@ Import constraint file:
 
 > Open file chooser dialog should appear.
 
-'/Users/marco/dvlp-2016-2/ocularium/specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl.expected' file.
+Select '/Users/marco/dvlp-2016-2/ocularium/specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl.expected' file.
+
+No error dialog must be presented.
+
+Export constraint file:
+
+    Tool | Ocularium | Export OCL...
+
+> Save file chooser dialog should appear.
+
+Select '/Users/marco/dvlp-2016-2/ocularium/specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl.expected' file.
 
 
