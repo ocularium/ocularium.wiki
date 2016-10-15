@@ -7,7 +7,8 @@ Set up ASDK:
     % export ASDK_HOME=/Users/marco/dvlp-2016-2/astah-plugin-SDK-1.2
     % export PATH=${PATH}:${ASDK_HOME}/bin
 > Terminal should echo commands back.
-** Note, on OS X, use the export command. Other systems may use the set command.
+
+> ** Note, on OS X, use the export command. Other systems may use the set command.
 
 Go to project folder:
 
@@ -15,13 +16,20 @@ Go to project folder:
     % pwd
 > Terminal should echo project folder back.
 
-Build project and launch Astah:
+Build project:
 
-    % ../../astah-plugin-SDK-1.2/bin/astah-build
-    % ../../astah-plugin-SDK-1.2/bin/astah-launch
+    % astah-build
+   
 > Maven should echo: 'BUILD SUCCESS' after build command.
 
+Launch Astah:
+
+    % astah-launch
+
+> Maven should echo: 'BUILD SUCCESS' after launch command.
+
 > Astah application window should open up after launch command.
+
 
 # Using Astah:
 
@@ -33,29 +41,47 @@ Open Warmer & Kleppe Royal and Loyal empty example Astah file:
 
     Select and open '/Users/marco/dvlp-2016-2/ocularium/specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2-empty.asta' file.
 
+Skip reference model update:
+
+    Select Cancel on Select Option dialog
 
 Check plugin installation info:
 
     Go to Astah Menu
 
-    Select Help | Plug in List
+    Select Help | Plugin List...
 
-> Plugin on list, plugin enabled, plugin name is, plugin description is.
+> Plugins dialog should open, ocularium simpleocl plugin for Astah* should be listed.
+
+> Ocularium simpleocl plugin state should be green.
+
+> Ocularium simpleocl plugin should be enabled (green).
 
 Import constraint file:
 
     Tool | Ocularium | Import OCL...
-> Message dialog should
+
+> Open file chooser dialog should appear.
+
+Select '/Users/marco/dvlp-2016-2/ocularium/specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl.expected' file.
+
+No error dialog must be presented.
+
 
 Export constraint file:
 
-    Tool | Ocularium | Export OCL...
-> Message dialog should
+    Tools | Ocularium | Export OCL...
+
+> Save file chooser dialog should appear.
+
+Select '/Users/marco/dvlp-2016-2/ocularium/specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl' file.
+
+> If the file already exists, select replace it.
 
 # Using Terminal:
 
 Check example OCL file content:
 
-    % diff ../specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl.check ../specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl.expected
+    % diff ../specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl ../specs/royalloyal/mangan-warmer-kleppe-royal-loyal-chapter-2.asta.ocl.expected
 
-> Contents should be the same.
+> Terminal will show no message and return prompt, indicating contents are the same.

@@ -20,8 +20,11 @@ The files are model revision dependent, we adopted the revision 2.5 (current as 
 
 We installed an Astah plugin in order to import a XMI model. Astah has a built-in XML import and export capability with a tool specific schema.
 
-## Requirements
+### Requirements
 
-![Ocularium Astah Plug-in Requirements](https://raw.githubusercontent.com/wiki/ocularium/ocularium/images/mangan-royal-loyal-requirements.png)
+![Royal and Loyal Requirements](https://raw.githubusercontent.com/wiki/ocularium/ocularium/images/mangan-royal-loyal-requirements.png)
 [Larger image](https://raw.githubusercontent.com/wiki/ocularium/ocularium/images/mangan-royal-loyal-requirements.png)
+
+
+## Hotel Locking from Daniel Jackson
 
