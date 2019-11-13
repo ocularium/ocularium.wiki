@@ -12,3 +12,10 @@ Bash commands:
     $ export PATH=${PATH}:${ASDK_HOME}/bin
     $ cd simpleocl/
     $ astah-build
+
+Astah does no support Java 11, need to downgrade JDK:
+
+    $ export JAVA_HOME="C:\\Program Files\\Java\\jdk1.8.0_191"
+
+Astah Professional License is expired. Need to open Astah Community manually.
+Openning specs/royalloyal and exporting OCL to a file.
