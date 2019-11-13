@@ -19,3 +19,6 @@ Astah does no support Java 11, need to downgrade JDK:
 
 Astah Professional License is expired. Need to open Astah Community manually.
 Openning specs/royalloyal and exporting OCL to a file.
+
+In order to test:
+    $ astah-mvn test
