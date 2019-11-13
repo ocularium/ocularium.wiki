@@ -6,9 +6,9 @@ Download Astah SDK from:
 
 Bash commands: 
 
-   $ $ git clone https://github.com/ocularium/ocularium.git
-   > $ cd ocularium/
-   > $ export ASDK_HOME=/c/temp/astah-plugin-SDK-1.5/
-   > $ export PATH=${PATH}:${ASDK_HOME}/bin
-   > $ cd simpleocl/
-   > $ astah-build
+   $ git clone https://github.com/ocularium/ocularium.git
+   $ cd ocularium/
+   $ export ASDK_HOME=/c/temp/astah-plugin-SDK-1.5/
+   $ export PATH=${PATH}:${ASDK_HOME}/bin
+   $ cd simpleocl/
+   $ astah-build
